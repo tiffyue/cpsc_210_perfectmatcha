@@ -1,0 +1,30 @@
+{
+    "drinks": [
+        {
+            "name": "Lavender Matcha Latte",
+            "price": 6.7,
+            "location": "Blenz Coffee",
+            "date": "2025-10-20",
+            "comments": "Smooth and sweet.",
+            "favorite": true,
+            "rating": 5,
+            "color": "Light Green and Purple",
+            "ceremonialGrade": "Premium",
+            "sugarLevel": "30%",
+            "iceLevel": "Regular"
+        },
+        {
+            "name": "Matcha Latte",
+            "price": 4.5,
+            "location": "Blue Chip",
+            "date": "2025-10-20",
+            "comments": "Smooth and thick.",
+            "favorite": false,
+            "rating": 3,
+            "color": "Dark Green",
+            "ceremonialGrade": "Normal",
+            "sugarLevel": "50%",
+            "iceLevel": "Less Ice"
+        }
+    ]
+}

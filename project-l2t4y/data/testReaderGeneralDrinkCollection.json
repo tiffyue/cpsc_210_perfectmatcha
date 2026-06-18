@@ -1,0 +1,30 @@
+{
+    "drinks": [
+        {
+            "name": "Iced Matcha Latte",
+            "price": 7.0,
+            "location": "Starbucks",
+            "date": "2025-10-19",
+            "comments": "Smooth and creamy.",
+            "favorite": true,
+            "rating": 4,
+            "color": "Dark Green",
+            "ceremonialGrade": "Premium",
+            "sugarLevel": "50%",
+            "iceLevel": "Regular"
+        },
+        {
+            "name": "Matcha Lemonade",
+            "price": 5.5,
+            "location": "JJ Bean",
+            "date": "2025-10-17",
+            "comments": "Tangy and refreshing.",
+            "favorite": false,
+            "rating": 3,
+            "color": "Yellowish Green",
+            "ceremonialGrade": "Normal",
+            "sugarLevel": "75%",
+            "iceLevel": "Less Ice"
+        }
+    ]
+}
